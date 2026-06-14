@@ -1,16 +1,59 @@
-# React + Vite
+# Suryapura Village Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, bilingual (English & Hindi) web application designed to bring digital transparency, rural development tracking, and real-time civic public services directly to local citizens. 
 
-Currently, two official plugins are available:
+This project layout features side-by-side language boards, making it incredibly accessible for community portal users to read, navigate, and cross-reference information simultaneously.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📸 Interface Previews
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Here is how the user interface adapts across different viewports. The application splits cleanly into a balanced dashboard on desktop computers and naturally stacks down into a crisp vertical reading track on mobile phones.
 
-## Expanding the ESLint configuration
+<table>
+  <tr>
+    <td valign="center"><strong>🖥️ Desktop Dashboard View</strong></td>
+    <td valign="center"><strong>📱 Responsive Mobile View</strong></td>
+  </tr>
+  <tr>
+    <td valign="top" width="65%">
+      <img src="./screenshots/Desktop view 1.png" alt="Suryapura Portal Desktop View" />
+      <img src="./screenshots/Desktop view 2.png" alt="Suryapura Portal Desktop View" />
+      <img src="./screenshots/Desktop view 3.png" alt="Suryapura Portal Desktop View" />
+      <img src="./screenshots/Desktop view 4.png" alt="Suryapura Portal Desktop View" />
+    </td>
+    <td valign="top" width="35%">
+      <img src="./screenshots/Mobile View.png" alt="Suryapura Portal Mobile View" />
+      <img src="./screenshots/Mobile View 2.png" alt="Suryapura Portal Mobile View" />
+      <img src="./screenshots/Mobile View 3.png" alt="Suryapura Portal Mobile View" />
+    </td>
+  </tr>
+</table>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Key Layout Features
+
+* **Bilingual Split Layout:** Displays essential village services in both English and Hindi concurrently side-by-side on desktop devices, removing the friction of constant translation toggles.
+* **Responsive Image Grid:** A modular structural gallery showcasing community development and regional initiatives with clean object-fitting crops across all screens.
+* **Sleek Informational Cards:** Modern, accessible content sections with localized title indicators and left-accent border highlights for a structured reading flow.
+* **Unified Language Architecture:** Built on top of a centralized state dictionary model that cleanly syncs strings globally down through nested layout elements.
+
+---
+
+## 🛠️ Developer Toolkit & Stack
+
+* **Library:** React (Functional Components)
+* **Styling Framework:** Tailwind CSS (Utility-First Responsive System)
+* **Build Tool:** Vite
+* **State Logic:** React Hooks (`useState`)
+
+---
+
+## 🚀 Local Installation & Setup
+
+Want to launch and view the interface locally on your environment machine? Follow these simple terminal commands sequence:
+
+1. **Clone the repository track:**
+   ```bash
+   git clone [https://github.com/Chandankhandal/suryapura-village-portal.git](https://github.com/Chandankhandal/suryapura-village-portal.git)
